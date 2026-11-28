@@ -13,6 +13,7 @@ openai.azure.com
 # === Anthropic ===
 anthropic.com
 claude.ai
+claude.com
 claudeusercontent.com
 
 # === Google / Gemini ===

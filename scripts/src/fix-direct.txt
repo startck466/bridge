@@ -44,8 +44,8 @@ zgjsks.com
 # 直连 0.9s 正常。客户端自动更新订阅时是走隧道拉的，所以这个域名必须直连。
 startck466.de5.net
 startck466.us.ci
-startck466.ccwu.cc
-startck466.cc.cd
+# 2026-11-26：cc.cd / ccwu.cc 两个 zone 已无任何 DNS 记录（面板显示 active 但记录为空），
+# 解析直接 gaierror，规则无效，已从本清单移除。
 
 # === 国内常用但域名不带 .cn ===
 # 这些走 GEOIP 一般能判对，放这里是为了确定性
