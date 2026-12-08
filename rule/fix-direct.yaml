@@ -1,6 +1,6 @@
 # bridge rule set: fix-direct
 # 修正层：该直连却被误判为代理
-# count: 40 | generated: 2026-12-08
+# count: 50 | generated: 2026-12-08
 # DO NOT EDIT — 修改请改 scripts/src/fix-direct.txt 后重新构建
 payload:
   - '+.gwy.cpta.com.cn'
@@ -43,3 +43,13 @@ payload:
   - '+.dl.steam.ksyna.com'
   - '+.steamchina.com'
   - '+.wmsjsteam.com'
+  - '+.manlaxy.com'
+  - '+.manlaxy.net'
+  - '+.manlaxycloud.com'
+  - '+.smogfly.com'
+  - '+.smogfly.net'
+  - '+.smogfly.cloud'
+  - '+.smogfly.club'
+  - '+.smogflycloud.com'
+  - '+.smogflycloud.net'
+  - '+.hzywinf.com'

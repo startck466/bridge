@@ -1,6 +1,6 @@
 # bridge rule set: cn
 # 国内域名（全量兜底）
-# count: 109909 | generated: 2026-12-08
+# count: 109899 | generated: 2026-12-08
 # DO NOT EDIT — 修改请改 scripts/src/cn.txt 后重新构建
 payload:
   - '+.0.zone'
@@ -48130,7 +48130,6 @@ payload:
   - '+.hzyread.com'
   - '+.hzyuejie.com'
   - '+.hzyuewan.com'
-  - '+.hzywinf.com'
   - '+.hzyxart.com'
   - '+.hzyye.com'
   - '+.hzyykjyxgs.xyz'
@@ -62559,9 +62558,6 @@ payload:
   - '+.manjuu.com'
   - '+.mankebao.com'
   - '+.mankewenxue.cc'
-  - '+.manlaxy.com'
-  - '+.manlaxy.net'
-  - '+.manlaxycloud.com'
   - '+.manli.ltd'
   - '+.manlinggame.com'
   - '+.manlinwood.com'
@@ -81636,12 +81632,6 @@ payload:
   - '+.smo-clinplus.com'
   - '+.smoba.net'
   - '+.smobird.cc'
-  - '+.smogfly.cloud'
-  - '+.smogfly.club'
-  - '+.smogfly.com'
-  - '+.smogfly.net'
-  - '+.smogflycloud.com'
-  - '+.smogflycloud.net'
   - '+.smohan.net'
   - '+.smoothgroup.cc'
   - '+.smoreroll.com'

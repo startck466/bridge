@@ -41,6 +41,16 @@ dl.bscstorage.net
 dl.steam.ksyna.com
 steamchina.com
 wmsjsteam.com
+manlaxy.com
+manlaxy.net
+manlaxycloud.com
+smogfly.com
+smogfly.net
+smogfly.cloud
+smogfly.club
+smogflycloud.com
+smogflycloud.net
+hzywinf.com
 apple.com
 icloud.com
 icloud-content.com
@@ -48180,7 +48190,6 @@ hzyoushu.com
 hzyread.com
 hzyuejie.com
 hzyuewan.com
-hzywinf.com
 hzyxart.com
 hzyye.com
 hzyykjyxgs.xyz
@@ -62609,9 +62618,6 @@ manjiwang.com
 manjuu.com
 mankebao.com
 mankewenxue.cc
-manlaxy.com
-manlaxy.net
-manlaxycloud.com
 manli.ltd
 manlinggame.com
 manlinwood.com
@@ -81686,12 +81692,6 @@ smmiki.com
 smo-clinplus.com
 smoba.net
 smobird.cc
-smogfly.cloud
-smogfly.club
-smogfly.com
-smogfly.net
-smogflycloud.com
-smogflycloud.net
 smohan.net
 smoothgroup.cc
 smoreroll.com

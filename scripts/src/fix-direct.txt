@@ -72,5 +72,18 @@ dl.bscstorage.net
 dl.steam.ksyna.com
 steamchina.com
 wmsjsteam.com
+# 2026-12-08 补充：国内 Steam CDN 对每个分片返回 HTTP 302 跳转至第三方存储域，
+# 虽大部分已在 cn 全量集内，仍提升至修正层以防上游波动，并确保精简版同样命中直连，
+# 避免高并发分片回落代理触发 TIME_WAIT 端口风暴。
+manlaxy.com
+manlaxy.net
+manlaxycloud.com
+smogfly.com
+smogfly.net
+smogfly.cloud
+smogfly.club
+smogflycloud.com
+smogflycloud.net
+hzywinf.com
 
 # 最后更新：2026-12-08

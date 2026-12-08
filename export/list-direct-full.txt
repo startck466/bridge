@@ -42,6 +42,16 @@ DOMAIN-SUFFIX,dl.bscstorage.net
 DOMAIN-SUFFIX,dl.steam.ksyna.com
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,wmsjsteam.com
+DOMAIN-SUFFIX,manlaxy.com
+DOMAIN-SUFFIX,manlaxy.net
+DOMAIN-SUFFIX,manlaxycloud.com
+DOMAIN-SUFFIX,smogfly.com
+DOMAIN-SUFFIX,smogfly.net
+DOMAIN-SUFFIX,smogfly.cloud
+DOMAIN-SUFFIX,smogfly.club
+DOMAIN-SUFFIX,smogflycloud.com
+DOMAIN-SUFFIX,smogflycloud.net
+DOMAIN-SUFFIX,hzywinf.com
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
@@ -48181,7 +48191,6 @@ DOMAIN-SUFFIX,hzyoushu.com
 DOMAIN-SUFFIX,hzyread.com
 DOMAIN-SUFFIX,hzyuejie.com
 DOMAIN-SUFFIX,hzyuewan.com
-DOMAIN-SUFFIX,hzywinf.com
 DOMAIN-SUFFIX,hzyxart.com
 DOMAIN-SUFFIX,hzyye.com
 DOMAIN-SUFFIX,hzyykjyxgs.xyz
@@ -62610,9 +62619,6 @@ DOMAIN-SUFFIX,manjiwang.com
 DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,mankebao.com
 DOMAIN-SUFFIX,mankewenxue.cc
-DOMAIN-SUFFIX,manlaxy.com
-DOMAIN-SUFFIX,manlaxy.net
-DOMAIN-SUFFIX,manlaxycloud.com
 DOMAIN-SUFFIX,manli.ltd
 DOMAIN-SUFFIX,manlinggame.com
 DOMAIN-SUFFIX,manlinwood.com
@@ -81687,12 +81693,6 @@ DOMAIN-SUFFIX,smmiki.com
 DOMAIN-SUFFIX,smo-clinplus.com
 DOMAIN-SUFFIX,smoba.net
 DOMAIN-SUFFIX,smobird.cc
-DOMAIN-SUFFIX,smogfly.cloud
-DOMAIN-SUFFIX,smogfly.club
-DOMAIN-SUFFIX,smogfly.com
-DOMAIN-SUFFIX,smogfly.net
-DOMAIN-SUFFIX,smogflycloud.com
-DOMAIN-SUFFIX,smogflycloud.net
 DOMAIN-SUFFIX,smohan.net
 DOMAIN-SUFFIX,smoothgroup.cc
 DOMAIN-SUFFIX,smoreroll.com

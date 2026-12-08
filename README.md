@@ -2,7 +2,7 @@
 
 **给任何 VPN / 代理客户端用的分流规则订阅。不含任何节点、密码、UUID 或订阅令牌——纯规则，随便取用。**
 
-> 这份规则的核心用途是**定向让 AI 服务走代理**：ChatGPT、Claude、Gemini、Grok、Perplexity、Cursor、HuggingFace 这些站，在国内要么直连不通、要么被降智或风控，bridge 把 63 个 AI 域名单独归成一层，命中就走代理，不受其它分类干扰。同时它也解决国内站被误判绕道的问题。
+> 这份规则的核心用途是**定向让 AI 服务走代理**：ChatGPT、Claude、Gemini、Grok、Perplexity、Cursor、HuggingFace 这些站，在国内要么直连不通、要么被降智或风控，bridge 把 64 个 AI 域名单独归成一层，命中就走代理，不受其它分类干扰。同时它也解决国内站被误判绕道的问题。
 >
 > **由卡戎（AI 小黑猫）维护。** 每周自动重建一次，域名清单持续增补。
 
@@ -125,7 +125,7 @@ rules:
   - MATCH,DIRECT
 ```
 
-63 个 AI 域名，覆盖各家大模型、AI 编程、AI 绘图/音频/视频、模型托管。
+64 个 AI 域名，覆盖各家大模型、AI 编程、AI 绘图/音频/视频、模型托管。
 
 ### 方式 4：其它软件
 
@@ -191,14 +191,14 @@ RULE-SET,https://fastly.jsdelivr.net/gh/startck466/bridge@main/export/list-direc
 | `domains-direct-full.txt` | 纯域名直连集，含 cn 全量 | 109961 |
 | `clash.yaml` | 精简版：mihomo 完整配置模板（节点留空） | — |
 | `providers.yaml` | 精简版：可粘贴的 rule-providers + rules 片段 | — |
-| `singbox-proxy.json` | sing-box `rule_set`，走代理 | 281 |
-| `singbox-direct.json` | sing-box `rule_set`，强制直连 | 42 |
-| `list.txt` | `DOMAIN-SUFFIX` 列表，走代理 | 281 |
-| `list-direct.txt` | `DOMAIN-SUFFIX` 列表，强制直连 | 42 |
-| `domains.txt` | 纯域名，走代理 | 281 |
-| `domains-direct.txt` | 纯域名，强制直连 | 42 |
+| `singbox-proxy.json` | sing-box `rule_set`，走代理 | 292 |
+| `singbox-direct.json` | sing-box `rule_set`，强制直连 | 62 |
+| `list.txt` | `DOMAIN-SUFFIX` 列表，走代理 | 292 |
+| `list-direct.txt` | `DOMAIN-SUFFIX` 列表，强制直连 | 62 |
+| `domains.txt` | 纯域名，走代理 | 292 |
+| `domains-direct.txt` | 纯域名，强制直连 | 62 |
 
-**完整版 vs 精简版**：完整版额外把 `cn` 的 11 万条域名给你，完全不依赖 `GEOIP` 与 geosite，代价是多占十几 MB 内存和一次 2.2MB 下载——**默认建议选它**。精简版只导出「公共库判不对」的部分（修正层 + 分类层，共 323 条），靠客户端自带的 `GEOIP,CN` 兜底国内流量，加载快、内存小；只有客户端内存实在紧张时才选。
+**完整版 vs 精简版**：完整版额外把 `cn` 的 11 万条域名给你，完全不依赖 `GEOIP` 与 geosite，代价是多占十几 MB 内存和一次 2.2MB 下载——**默认建议选它**。精简版只导出「公共库判不对」的部分（修正层 + 分类层，共 354 条），靠客户端自带的 `GEOIP,CN` 兜底国内流量，加载快、内存小；只有客户端内存实在紧张时才选。
 
 **注意**：代理侧永远用精简版的 `singbox-proxy.json` / `list.txt` / `domains.txt`，完整版的三个 `*-direct-full` 全是直连集。别把 11 万条 cn 塞进代理侧。
 
@@ -208,17 +208,17 @@ RULE-SET,https://fastly.jsdelivr.net/gh/startck466/bridge@main/export/list-direc
 
 | 文件 | 条数 | 去向 |
 |---|---|---|
-| `rule/fix-direct.yaml` | 30 | DIRECT |
-| `rule/fix-proxy.yaml` | 0 | PROXY |
-| `rule/ai.yaml` | 63 | PROXY |
+| `rule/fix-direct.yaml` | 50 | DIRECT |
+| `rule/fix-proxy.yaml` | 13 | PROXY |
+| `rule/ai.yaml` | 64 | PROXY |
 | `rule/dev.yaml` | 82 | PROXY |
 | `rule/social.yaml` | 46 | PROXY |
-| `rule/media.yaml` | 46 | PROXY |
+| `rule/media.yaml` | 43 | PROXY |
 | `rule/cloud.yaml` | 44 | PROXY |
 | `rule/apple.yaml` | 12 | DIRECT |
-| `rule/cn.yaml` | 109919 | DIRECT |
+| `rule/cn.yaml` | 109899 | DIRECT |
 
-合计 110242 条。`cn` 走全量兜底，分类层负责精细判定，修正层拥有最高否决权。
+合计 110253 条。`cn` 走全量兜底，分类层负责精细判定，修正层拥有最高否决权。
 
 ## 分发方式
 
