@@ -1,6 +1,6 @@
 # bridge rule set: cn
 # 国内域名（全量兜底）
-# count: 109914 | generated: 2026-11-29
+# count: 109909 | generated: 2026-12-08
 # DO NOT EDIT — 修改请改 scripts/src/cn.txt 后重新构建
 payload:
   - '+.0.zone'
@@ -22270,7 +22270,6 @@ payload:
   - '+.cllk.net'
   - '+.clloz.com'
   - '+.clmpg.com'
-  - '+.clngaa.com'
   - '+.clockin.biz'
   - '+.cloooud.com'
   - '+.cloopen.com'
@@ -30630,7 +30629,6 @@ payload:
   - '+.ecbos.com'
   - '+.eccang.com'
   - '+.eccc-china.com'
-  - '+.eccdnx.com'
   - '+.eccn.com'
   - '+.eccnmall.com'
   - '+.ecco-market.com'
@@ -71550,7 +71548,6 @@ payload:
   - '+.ppgg.in'
   - '+.ppgmm.com'
   - '+.ppgslb.com'
-  - '+.pphimalayanrt.com'
   - '+.ppia-china.com'
   - '+.ppinfra.com'
   - '+.ppio.cloud'
@@ -82862,7 +82859,6 @@ payload:
   - '+.steam302.xyz'
   - '+.steambig.com'
   - '+.steamboxs.com'
-  - '+.steamchina.com'
   - '+.steamcn.com'
   - '+.steamdd.com'
   - '+.steamdt.com'
@@ -94297,7 +94293,6 @@ payload:
   - '+.wmqzyyy.com'
   - '+.wmrjkf.com'
   - '+.wms100.com'
-  - '+.wmsjsteam.com'
   - '+.wmsjyun.com'
   - '+.wmslz.com'
   - '+.wmsub.com'

@@ -1,5 +1,5 @@
 # bridge —— 该走代理的域名（classical 规则集）
-# 生成: 2026-11-26   由卡戎（AI 小黑猫）维护
+# 生成: 2026-12-08   由卡戎（AI 小黑猫）维护
 # 格式: DOMAIN-SUFFIX，不含策略名，策略在使用处指定
 # Clash 引用时 behavior 用 classical；Surge 用 RULE-SET
 DOMAIN-SUFFIX,google.com
@@ -23,6 +23,7 @@ DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,openai.azure.com
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,aistudio.google.com

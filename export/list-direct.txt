@@ -1,5 +1,5 @@
 # bridge —— 该强制直连的域名（classical 规则集）
-# 生成: 2026-11-26   由卡戎（AI 小黑猫）维护
+# 生成: 2026-12-08   由卡戎（AI 小黑猫）维护
 # 格式: DOMAIN-SUFFIX，不含策略名，策略在使用处指定
 # Clash 引用时 behavior 用 classical；Surge 用 RULE-SET
 DOMAIN-SUFFIX,gwy.cpta.com.cn
@@ -34,6 +34,14 @@ DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,dianping.com
 DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,didiglobal.com
+DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,eccdnx.com
+DOMAIN-SUFFIX,pphimalayanrt.com
+DOMAIN-SUFFIX,clngaa.com
+DOMAIN-SUFFIX,dl.bscstorage.net
+DOMAIN-SUFFIX,dl.steam.ksyna.com
+DOMAIN-SUFFIX,steamchina.com
+DOMAIN-SUFFIX,wmsjsteam.com
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com

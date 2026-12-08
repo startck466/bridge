@@ -1,5 +1,5 @@
 # bridge —— 该强制直连的域名清单（含 cn 全量）
-# 生成: 2026-11-26   由卡戎（AI 小黑猫）维护
+# 生成: 2026-12-08   由卡戎（AI 小黑猫）维护
 # 每行一个域名，匹配其全部子域。任何客户端都能吃。
 gwy.cpta.com.cn
 cpta.com.cn
@@ -33,6 +33,14 @@ meituan.com
 dianping.com
 ele.me
 didiglobal.com
+steamserver.net
+eccdnx.com
+pphimalayanrt.com
+clngaa.com
+dl.bscstorage.net
+dl.steam.ksyna.com
+steamchina.com
+wmsjsteam.com
 apple.com
 icloud.com
 icloud-content.com
@@ -22312,7 +22320,6 @@ clled.com
 cllk.net
 clloz.com
 clmpg.com
-clngaa.com
 clockin.biz
 cloooud.com
 cloopen.com
@@ -30672,7 +30679,6 @@ ecboo.com
 ecbos.com
 eccang.com
 eccc-china.com
-eccdnx.com
 eccn.com
 eccnmall.com
 ecco-market.com
@@ -71592,7 +71598,6 @@ ppgame.com
 ppgg.in
 ppgmm.com
 ppgslb.com
-pphimalayanrt.com
 ppia-china.com
 ppinfra.com
 ppio.cloud
@@ -82904,7 +82909,6 @@ steam.com
 steam302.xyz
 steambig.com
 steamboxs.com
-steamchina.com
 steamcn.com
 steamdd.com
 steamdt.com
@@ -94339,7 +94343,6 @@ wmqt.net
 wmqzyyy.com
 wmrjkf.com
 wms100.com
-wmsjsteam.com
 wmsjyun.com
 wmslz.com
 wmsub.com

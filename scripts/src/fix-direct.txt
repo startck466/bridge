@@ -6,7 +6,7 @@
 #   3. 公共规则库未收录，GEOIP 判不出来
 #
 # 每条请注明原因和日期，方便后续复查是否还有必要
-# 最后更新：2026-11-05
+# 最后更新：2026-12-08
 
 # === 考试 / 政务（走代理会触发风控或直接打不开）===
 # 国考、省考报名系统，必须直连
@@ -57,4 +57,20 @@ dianping.com
 ele.me
 didiglobal.com
 
-# 最后更新：2026-11-05
+# === Steam 调度与国内下载 CDN（2026-12-08）===
+# 根因：Steam 登录与下载调度长连接（*.steamserver.net）解析为境外 Valve CM IP，
+# 不在 cn 也不命中 GEOIP,CN，落入 MATCH 走代理后 Valve 识别出口为海外 IP，
+# 即使客户端切换国内下载地区仍只下发香港/海外 CDN，拖慢下载且消耗代理流量。
+# 将调度域名与国内下载 CDN 统一放进修正层（商店/社区/API 仍在 media 走代理）：
+#   - 完整版与 TUN 模式下最高优先级直连，不受上游 direct-list 波动影响；
+#   - 精简版（不含 cn 全量）同样可覆盖 Steam 满速下载。
+steamserver.net
+eccdnx.com
+pphimalayanrt.com
+clngaa.com
+dl.bscstorage.net
+dl.steam.ksyna.com
+steamchina.com
+wmsjsteam.com
+
+# 最后更新：2026-12-08

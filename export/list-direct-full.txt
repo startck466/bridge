@@ -1,5 +1,5 @@
 # bridge —— 该强制直连的域名（classical 规则集，含 cn 全量）
-# 生成: 2026-11-26   由卡戎（AI 小黑猫）维护
+# 生成: 2026-12-08   由卡戎（AI 小黑猫）维护
 # 格式: DOMAIN-SUFFIX，不含策略名，策略在使用处指定
 # Clash 引用时 behavior 用 classical；Surge 用 RULE-SET
 DOMAIN-SUFFIX,gwy.cpta.com.cn
@@ -34,6 +34,14 @@ DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,dianping.com
 DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,didiglobal.com
+DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,eccdnx.com
+DOMAIN-SUFFIX,pphimalayanrt.com
+DOMAIN-SUFFIX,clngaa.com
+DOMAIN-SUFFIX,dl.bscstorage.net
+DOMAIN-SUFFIX,dl.steam.ksyna.com
+DOMAIN-SUFFIX,steamchina.com
+DOMAIN-SUFFIX,wmsjsteam.com
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
@@ -22313,7 +22321,6 @@ DOMAIN-SUFFIX,clled.com
 DOMAIN-SUFFIX,cllk.net
 DOMAIN-SUFFIX,clloz.com
 DOMAIN-SUFFIX,clmpg.com
-DOMAIN-SUFFIX,clngaa.com
 DOMAIN-SUFFIX,clockin.biz
 DOMAIN-SUFFIX,cloooud.com
 DOMAIN-SUFFIX,cloopen.com
@@ -30673,7 +30680,6 @@ DOMAIN-SUFFIX,ecboo.com
 DOMAIN-SUFFIX,ecbos.com
 DOMAIN-SUFFIX,eccang.com
 DOMAIN-SUFFIX,eccc-china.com
-DOMAIN-SUFFIX,eccdnx.com
 DOMAIN-SUFFIX,eccn.com
 DOMAIN-SUFFIX,eccnmall.com
 DOMAIN-SUFFIX,ecco-market.com
@@ -71593,7 +71599,6 @@ DOMAIN-SUFFIX,ppgame.com
 DOMAIN-SUFFIX,ppgg.in
 DOMAIN-SUFFIX,ppgmm.com
 DOMAIN-SUFFIX,ppgslb.com
-DOMAIN-SUFFIX,pphimalayanrt.com
 DOMAIN-SUFFIX,ppia-china.com
 DOMAIN-SUFFIX,ppinfra.com
 DOMAIN-SUFFIX,ppio.cloud
@@ -82905,7 +82910,6 @@ DOMAIN-SUFFIX,steam.com
 DOMAIN-SUFFIX,steam302.xyz
 DOMAIN-SUFFIX,steambig.com
 DOMAIN-SUFFIX,steamboxs.com
-DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steamcn.com
 DOMAIN-SUFFIX,steamdd.com
 DOMAIN-SUFFIX,steamdt.com
@@ -94340,7 +94344,6 @@ DOMAIN-SUFFIX,wmqt.net
 DOMAIN-SUFFIX,wmqzyyy.com
 DOMAIN-SUFFIX,wmrjkf.com
 DOMAIN-SUFFIX,wms100.com
-DOMAIN-SUFFIX,wmsjsteam.com
 DOMAIN-SUFFIX,wmsjyun.com
 DOMAIN-SUFFIX,wmslz.com
 DOMAIN-SUFFIX,wmsub.com
