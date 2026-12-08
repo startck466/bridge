@@ -1,1 +1,1 @@
-fe8558a910256b18f07828d6f62750a2dd6e21b0  # steam fix-direct 2026-12-08
+e3e8b78b044a66dd7e006741853ea73ee870b08d  # fix-direct Steam 302 + tcp-concurrent off
