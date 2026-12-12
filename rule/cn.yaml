@@ -1,6 +1,6 @@
 # bridge rule set: cn
 # 国内域名（全量兜底）
-# count: 109899 | generated: 2026-12-08
+# count: 109889 | generated: 2026-12-12
 # DO NOT EDIT — 修改请改 scripts/src/cn.txt 后重新构建
 payload:
   - '+.0.zone'
@@ -1067,7 +1067,6 @@ payload:
   - '+.1000xuexi.com'
   - '+.1000xun.com'
   - '+.1000zhu.com'
-  - '+.10010.com'
   - '+.10010.net'
   - '+.10010.team'
   - '+.10010400.net'
@@ -2937,7 +2936,6 @@ payload:
   - '+.2523.com'
   - '+.25285577.com'
   - '+.2529.com'
-  - '+.253.com'
   - '+.25395.vip'
   - '+.253952.com'
   - '+.253u.com'
@@ -22630,7 +22628,6 @@ payload:
   - '+.cmodel.com'
   - '+.cmodes.com'
   - '+.cmol.com'
-  - '+.cmpassport.com'
   - '+.cmpay.com'
   - '+.cmpe360.com'
   - '+.cmpedu.com'
@@ -36416,8 +36413,6 @@ payload:
   - '+.geeseteam.com'
   - '+.geesic.com'
   - '+.geespace.com'
-  - '+.geetest.com'
-  - '+.geevisit.com'
   - '+.geewaza.com'
   - '+.geexek.com'
   - '+.geezn.com'
@@ -36552,7 +36547,6 @@ payload:
   - '+.gepcc.com'
   - '+.gephb.com'
   - '+.gepubbs.com'
-  - '+.gepush.com'
   - '+.geren-jianli.com'
   - '+.gerenjianli.com'
   - '+.gerhard-china.com'
@@ -36591,7 +36585,6 @@ payload:
   - '+.getsurfboard.com'
   - '+.gettopacoustic.com'
   - '+.getu.fun'
-  - '+.getui.com'
   - '+.getui.net'
   - '+.getui.vip'
   - '+.getvidi.co'
@@ -48709,7 +48702,6 @@ payload:
   - '+.iczoom.com'
   - '+.id-bear.com'
   - '+.id57.com'
-  - '+.id6.me'
   - '+.ida-a.org'
   - '+.idachu.com'
   - '+.idacn.org'
@@ -89887,7 +89879,6 @@ payload:
   - '+.unicomgd.com'
   - '+.unicomjnwy.com'
   - '+.unicomlife.com'
-  - '+.unicompayment.com'
   - '+.unicompayment.net'
   - '+.unicompayment.org'
   - '+.unicomtest.com'
@@ -108909,7 +108900,6 @@ payload:
   - '+.zujiant.com'
   - '+.zujingpai.com'
   - '+.zujuanku.com'
-  - '+.zujuanyi.com'
   - '+.zuk.com'
   - '+.zuka666.com'
   - '+.zukang88.com'

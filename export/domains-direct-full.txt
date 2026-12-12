@@ -1,5 +1,5 @@
 # bridge —— 该强制直连的域名清单（含 cn 全量）
-# 生成: 2026-12-08   由卡戎（AI 小黑猫）维护
+# 生成: 2026-12-12   由卡戎（AI 小黑猫）维护
 # 每行一个域名，匹配其全部子域。任何客户端都能吃。
 gwy.cpta.com.cn
 cpta.com.cn
@@ -15,11 +15,40 @@ zxxk.com
 xkw.com
 jyeoo.com
 zujuan.com
+zujuanyi.com
 21cnjy.com
+chujuan.cn
+kuketang.cn
+beikeyi.cn
+xkw.cn
+zxxk.cn
+zujuan.cn
 jiaoyu.taobao.com
 chaoxing.com
 xuetangx.com
 icourse163.org
+geetest.com
+geevisit.com
+geetest.cn
+dun.163.com
+dun.163yun.com
+captcha.gtimg.com
+turing.captcha.qcloud.com
+cmpassport.com
+10086.cn
+id6.me
+189.cn
+10010.com
+unicompayment.com
+wosms.cn
+wo.cn
+wostore.cn
+253.com
+getui.com
+gepush.com
+jpush.cn
+jiguang.cn
+dcloud.net.cn
 fenbi.com
 offcn.com
 huatu.com
@@ -1127,7 +1156,6 @@ apple-dns.net
 1000xuexi.com
 1000xun.com
 1000zhu.com
-10010.com
 10010.net
 10010.team
 10010400.net
@@ -2997,7 +3025,6 @@ apple-dns.net
 2523.com
 25285577.com
 2529.com
-253.com
 25395.vip
 253952.com
 253u.com
@@ -22690,7 +22717,6 @@ cmoc.com
 cmodel.com
 cmodes.com
 cmol.com
-cmpassport.com
 cmpay.com
 cmpe360.com
 cmpedu.com
@@ -36476,8 +36502,6 @@ geermurmt.com
 geeseteam.com
 geesic.com
 geespace.com
-geetest.com
-geevisit.com
 geewaza.com
 geexek.com
 geezn.com
@@ -36612,7 +36636,6 @@ geovisearth.com
 gepcc.com
 gephb.com
 gepubbs.com
-gepush.com
 geren-jianli.com
 gerenjianli.com
 gerhard-china.com
@@ -36651,7 +36674,6 @@ getrebuild.com
 getsurfboard.com
 gettopacoustic.com
 getu.fun
-getui.com
 getui.net
 getui.vip
 getvidi.co
@@ -48769,7 +48791,6 @@ iczhiku.com
 iczoom.com
 id-bear.com
 id57.com
-id6.me
 ida-a.org
 idachu.com
 idacn.org
@@ -89947,7 +89968,6 @@ unicom-cz.com
 unicomgd.com
 unicomjnwy.com
 unicomlife.com
-unicompayment.com
 unicompayment.net
 unicompayment.org
 unicomtest.com
@@ -108969,7 +108989,6 @@ zuji360.com
 zujiant.com
 zujingpai.com
 zujuanku.com
-zujuanyi.com
 zuk.com
 zuka666.com
 zukang88.com

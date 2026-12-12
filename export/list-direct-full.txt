@@ -1,5 +1,5 @@
 # bridge —— 该强制直连的域名（classical 规则集，含 cn 全量）
-# 生成: 2026-12-08   由卡戎（AI 小黑猫）维护
+# 生成: 2026-12-12   由卡戎（AI 小黑猫）维护
 # 格式: DOMAIN-SUFFIX，不含策略名，策略在使用处指定
 # Clash 引用时 behavior 用 classical；Surge 用 RULE-SET
 DOMAIN-SUFFIX,gwy.cpta.com.cn
@@ -16,11 +16,40 @@ DOMAIN-SUFFIX,zxxk.com
 DOMAIN-SUFFIX,xkw.com
 DOMAIN-SUFFIX,jyeoo.com
 DOMAIN-SUFFIX,zujuan.com
+DOMAIN-SUFFIX,zujuanyi.com
 DOMAIN-SUFFIX,21cnjy.com
+DOMAIN-SUFFIX,chujuan.cn
+DOMAIN-SUFFIX,kuketang.cn
+DOMAIN-SUFFIX,beikeyi.cn
+DOMAIN-SUFFIX,xkw.cn
+DOMAIN-SUFFIX,zxxk.cn
+DOMAIN-SUFFIX,zujuan.cn
 DOMAIN-SUFFIX,jiaoyu.taobao.com
 DOMAIN-SUFFIX,chaoxing.com
 DOMAIN-SUFFIX,xuetangx.com
 DOMAIN-SUFFIX,icourse163.org
+DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
+DOMAIN-SUFFIX,geetest.cn
+DOMAIN-SUFFIX,dun.163.com
+DOMAIN-SUFFIX,dun.163yun.com
+DOMAIN-SUFFIX,captcha.gtimg.com
+DOMAIN-SUFFIX,turing.captcha.qcloud.com
+DOMAIN-SUFFIX,cmpassport.com
+DOMAIN-SUFFIX,10086.cn
+DOMAIN-SUFFIX,id6.me
+DOMAIN-SUFFIX,189.cn
+DOMAIN-SUFFIX,10010.com
+DOMAIN-SUFFIX,unicompayment.com
+DOMAIN-SUFFIX,wosms.cn
+DOMAIN-SUFFIX,wo.cn
+DOMAIN-SUFFIX,wostore.cn
+DOMAIN-SUFFIX,253.com
+DOMAIN-SUFFIX,getui.com
+DOMAIN-SUFFIX,gepush.com
+DOMAIN-SUFFIX,jpush.cn
+DOMAIN-SUFFIX,jiguang.cn
+DOMAIN-SUFFIX,dcloud.net.cn
 DOMAIN-SUFFIX,fenbi.com
 DOMAIN-SUFFIX,offcn.com
 DOMAIN-SUFFIX,huatu.com
@@ -1128,7 +1157,6 @@ DOMAIN-SUFFIX,1000uc.com
 DOMAIN-SUFFIX,1000xuexi.com
 DOMAIN-SUFFIX,1000xun.com
 DOMAIN-SUFFIX,1000zhu.com
-DOMAIN-SUFFIX,10010.com
 DOMAIN-SUFFIX,10010.net
 DOMAIN-SUFFIX,10010.team
 DOMAIN-SUFFIX,10010400.net
@@ -2998,7 +3026,6 @@ DOMAIN-SUFFIX,251400.com
 DOMAIN-SUFFIX,2523.com
 DOMAIN-SUFFIX,25285577.com
 DOMAIN-SUFFIX,2529.com
-DOMAIN-SUFFIX,253.com
 DOMAIN-SUFFIX,25395.vip
 DOMAIN-SUFFIX,253952.com
 DOMAIN-SUFFIX,253u.com
@@ -22691,7 +22718,6 @@ DOMAIN-SUFFIX,cmoc.com
 DOMAIN-SUFFIX,cmodel.com
 DOMAIN-SUFFIX,cmodes.com
 DOMAIN-SUFFIX,cmol.com
-DOMAIN-SUFFIX,cmpassport.com
 DOMAIN-SUFFIX,cmpay.com
 DOMAIN-SUFFIX,cmpe360.com
 DOMAIN-SUFFIX,cmpedu.com
@@ -36477,8 +36503,6 @@ DOMAIN-SUFFIX,geermurmt.com
 DOMAIN-SUFFIX,geeseteam.com
 DOMAIN-SUFFIX,geesic.com
 DOMAIN-SUFFIX,geespace.com
-DOMAIN-SUFFIX,geetest.com
-DOMAIN-SUFFIX,geevisit.com
 DOMAIN-SUFFIX,geewaza.com
 DOMAIN-SUFFIX,geexek.com
 DOMAIN-SUFFIX,geezn.com
@@ -36613,7 +36637,6 @@ DOMAIN-SUFFIX,geovisearth.com
 DOMAIN-SUFFIX,gepcc.com
 DOMAIN-SUFFIX,gephb.com
 DOMAIN-SUFFIX,gepubbs.com
-DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,geren-jianli.com
 DOMAIN-SUFFIX,gerenjianli.com
 DOMAIN-SUFFIX,gerhard-china.com
@@ -36652,7 +36675,6 @@ DOMAIN-SUFFIX,getrebuild.com
 DOMAIN-SUFFIX,getsurfboard.com
 DOMAIN-SUFFIX,gettopacoustic.com
 DOMAIN-SUFFIX,getu.fun
-DOMAIN-SUFFIX,getui.com
 DOMAIN-SUFFIX,getui.net
 DOMAIN-SUFFIX,getui.vip
 DOMAIN-SUFFIX,getvidi.co
@@ -48770,7 +48792,6 @@ DOMAIN-SUFFIX,iczhiku.com
 DOMAIN-SUFFIX,iczoom.com
 DOMAIN-SUFFIX,id-bear.com
 DOMAIN-SUFFIX,id57.com
-DOMAIN-SUFFIX,id6.me
 DOMAIN-SUFFIX,ida-a.org
 DOMAIN-SUFFIX,idachu.com
 DOMAIN-SUFFIX,idacn.org
@@ -89948,7 +89969,6 @@ DOMAIN-SUFFIX,unicom-cz.com
 DOMAIN-SUFFIX,unicomgd.com
 DOMAIN-SUFFIX,unicomjnwy.com
 DOMAIN-SUFFIX,unicomlife.com
-DOMAIN-SUFFIX,unicompayment.com
 DOMAIN-SUFFIX,unicompayment.net
 DOMAIN-SUFFIX,unicompayment.org
 DOMAIN-SUFFIX,unicomtest.com
@@ -108970,7 +108990,6 @@ DOMAIN-SUFFIX,zuji360.com
 DOMAIN-SUFFIX,zujiant.com
 DOMAIN-SUFFIX,zujingpai.com
 DOMAIN-SUFFIX,zujuanku.com
-DOMAIN-SUFFIX,zujuanyi.com
 DOMAIN-SUFFIX,zuk.com
 DOMAIN-SUFFIX,zuka666.com
 DOMAIN-SUFFIX,zukang88.com

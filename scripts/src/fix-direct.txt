@@ -6,7 +6,7 @@
 #   3. 公共规则库未收录，GEOIP 判不出来
 #
 # 每条请注明原因和日期，方便后续复查是否还有必要
-# 最后更新：2026-12-08
+# 最后更新：2026-12-12
 
 # === 考试 / 政务（走代理会触发风控或直接打不开）===
 # 国考、省考报名系统，必须直连
@@ -27,11 +27,46 @@ zxxk.com
 xkw.com
 jyeoo.com
 zujuan.com
+zujuanyi.com
 21cnjy.com
+chujuan.cn
+kuketang.cn
+beikeyi.cn
+xkw.cn
+zxxk.cn
+zujuan.cn
 jiaoyu.taobao.com
 chaoxing.com
 xuetangx.com
 icourse163.org
+
+# === 登录验证码与风控（2026-12-12）===
+# 学科网/组卷网强依赖极验等国产行为验证码，精简版不含 cn 兜底，提升至修正层直连
+geetest.com
+geevisit.com
+geetest.cn
+dun.163.com
+dun.163yun.com
+captcha.gtimg.com
+turing.captcha.qcloud.com
+
+# === 手机运营商一键登录与号码认证（2026-12-12）===
+# 手机端 App 本机号一键登录及推送认证网关，走代理或假 IP 会直接卡死
+cmpassport.com
+10086.cn
+id6.me
+189.cn
+10010.com
+unicompayment.com
+wosms.cn
+wo.cn
+wostore.cn
+253.com
+getui.com
+gepush.com
+jpush.cn
+jiguang.cn
+dcloud.net.cn
 
 # === 考公培训（粉笔等，接口需国内 IP）===
 fenbi.com
@@ -86,4 +121,4 @@ smogflycloud.com
 smogflycloud.net
 hzywinf.com
 
-# 最后更新：2026-12-08
+# 最后更新：2026-12-12
