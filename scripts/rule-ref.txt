@@ -1,1 +1,1 @@
-e3e8b78b044a66dd7e006741853ea73ee870b08d  # fix-direct Steam 302 + tcp-concurrent off
+6c887bef7077e5f76dbbc446ffef89ca1eceaf3b  # fix-direct xkw/zujuan/captcha/onekey + fake-ip-filter
