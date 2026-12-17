@@ -1,1 +1,1 @@
-6c887bef7077e5f76dbbc446ffef89ca1eceaf3b  # fix-direct xkw/zujuan/captcha/onekey + fake-ip-filter
+7a51014297aacadcb5f742cc9d2a332a6ec04bef  # weekly 2026-12-17
