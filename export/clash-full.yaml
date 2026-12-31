@@ -1,6 +1,6 @@
 # ============================================================
 # bridge —— 分流规则模板（不含任何节点）· 完整版（含 cn 全量）
-# 生成: 2026-12-17   由卡戎（AI 小黑猫）维护
+# 生成: 2026-12-31   由卡戎（AI 小黑猫）维护
 # 说明: https://github.com/startck466/bridge
 # ============================================================
 #
@@ -34,7 +34,6 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: false
 find-process-mode: off
-global-client-fingerprint: chrome
 
 dns:
   enable: true
@@ -44,12 +43,37 @@ dns:
   fake-ip-filter:
     - "*.lan"
     - "*.local"
+    - "localhost.ptlogin2.qq.com"
+    - "+.zxxk.com"
+    - "+.xkw.com"
+    - "+.zujuan.com"
+    - "+.zujuanyi.com"
+    - "+.21cnjy.com"
+    - "+.geetest.com"
+    - "+.geevisit.com"
+    - "+.cmpassport.com"
+    - "+.10086.cn"
+    - "+.id6.me"
+    - "+.189.cn"
+    - "+.10010.com"
+    - "+.wo.cn"
+    - "+.wosms.cn"
+    - "+.wostore.cn"
+    - "+.unicompayment.com"
+    - "+.weixin.qq.com"
+    - "+.wx.qq.com"
+    - "graph.qq.com"
+    - "+.ptlogin2.qq.com"
+    - "+.alipay.com"
   default-nameserver:
     - 223.5.5.5
     - 119.29.29.29
+  # 解析代理服务器域名本身必须走直连国内 DoH，否则会形成循环依赖
   proxy-server-nameserver:
     - https://dns.alidns.com/dns-query
     - https://doh.pub/dns-query
+  # 全部域名统一问国内 DoH。不要加境外 DoH、不要加 fallback 到 1.1.1.1/8.8.8.8：
+  # 国内直连境外 DoH 必超时，会让所有海外域名解析失败 5000ms（2026-11-07 实测）。
   nameserver:
     - https://dns.alidns.com/dns-query
     - https://doh.pub/dns-query

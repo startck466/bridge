@@ -203,7 +203,6 @@ def build_subscription(cats_count, today, user='startck466', repo='bridge'):
     out.append('unified-delay: true')
     out.append('tcp-concurrent: false')
     out.append('find-process-mode: off')
-    out.append('global-client-fingerprint: chrome')
     out.append('')
     out.append('dns:')
     for line in DNS_BLOCK:

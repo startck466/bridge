@@ -186,19 +186,19 @@ RULE-SET,https://fastly.jsdelivr.net/gh/startck466/bridge@main/export/list-direc
 |---|---|---|
 | `clash-full.yaml` | **推荐**：mihomo 完整配置模板，含 `cn` 全量（节点留空） | — |
 | `providers-full.yaml` | 可粘贴片段，含 `cn` 全量 | — |
-| `singbox-direct-full.json` | sing-box 直连集，含 cn 全量 | 109961 |
-| `list-direct-full.txt` | `DOMAIN-SUFFIX` 直连集，含 cn 全量 | 109961 |
-| `domains-direct-full.txt` | 纯域名直连集，含 cn 全量 | 109961 |
+| `singbox-direct-full.json` | sing-box 直连集，含 cn 全量 | 108156 |
+| `list-direct-full.txt` | `DOMAIN-SUFFIX` 直连集，含 cn 全量 | 108156 |
+| `domains-direct-full.txt` | 纯域名直连集，含 cn 全量 | 108156 |
 | `clash.yaml` | 精简版：mihomo 完整配置模板（节点留空） | — |
 | `providers.yaml` | 精简版：可粘贴的 rule-providers + rules 片段 | — |
 | `singbox-proxy.json` | sing-box `rule_set`，走代理 | 292 |
-| `singbox-direct.json` | sing-box `rule_set`，强制直连 | 62 |
+| `singbox-direct.json` | sing-box `rule_set`，强制直连 | 91 |
 | `list.txt` | `DOMAIN-SUFFIX` 列表，走代理 | 292 |
-| `list-direct.txt` | `DOMAIN-SUFFIX` 列表，强制直连 | 62 |
+| `list-direct.txt` | `DOMAIN-SUFFIX` 列表，强制直连 | 91 |
 | `domains.txt` | 纯域名，走代理 | 292 |
-| `domains-direct.txt` | 纯域名，强制直连 | 62 |
+| `domains-direct.txt` | 纯域名，强制直连 | 91 |
 
-**完整版 vs 精简版**：完整版额外把 `cn` 的 11 万条域名给你，完全不依赖 `GEOIP` 与 geosite，代价是多占十几 MB 内存和一次 2.2MB 下载——**默认建议选它**。精简版只导出「公共库判不对」的部分（修正层 + 分类层，共 354 条），靠客户端自带的 `GEOIP,CN` 兜底国内流量，加载快、内存小；只有客户端内存实在紧张时才选。
+**完整版 vs 精简版**：完整版额外把 `cn` 的 11 万条域名给你，完全不依赖 `GEOIP` 与 geosite，代价是多占十几 MB 内存和一次 2.2MB 下载——**默认建议选它**。精简版只导出「公共库判不对」的部分（修正层 + 分类层，共 383 条），靠客户端自带的 `GEOIP,CN` 兜底国内流量，加载快、内存小；只有客户端内存实在紧张时才选。
 
 **注意**：代理侧永远用精简版的 `singbox-proxy.json` / `list.txt` / `domains.txt`，完整版的三个 `*-direct-full` 全是直连集。别把 11 万条 cn 塞进代理侧。
 
@@ -208,7 +208,7 @@ RULE-SET,https://fastly.jsdelivr.net/gh/startck466/bridge@main/export/list-direc
 
 | 文件 | 条数 | 去向 |
 |---|---|---|
-| `rule/fix-direct.yaml` | 50 | DIRECT |
+| `rule/fix-direct.yaml` | 79 | DIRECT |
 | `rule/fix-proxy.yaml` | 13 | PROXY |
 | `rule/ai.yaml` | 64 | PROXY |
 | `rule/dev.yaml` | 82 | PROXY |
@@ -216,9 +216,9 @@ RULE-SET,https://fastly.jsdelivr.net/gh/startck466/bridge@main/export/list-direc
 | `rule/media.yaml` | 43 | PROXY |
 | `rule/cloud.yaml` | 44 | PROXY |
 | `rule/apple.yaml` | 12 | DIRECT |
-| `rule/cn.yaml` | 109899 | DIRECT |
+| `rule/cn.yaml` | 108065 | DIRECT |
 
-合计 110253 条。`cn` 走全量兜底，分类层负责精细判定，修正层拥有最高否决权。
+合计 108448 条。`cn` 走全量兜底，分类层负责精细判定，修正层拥有最高否决权。
 
 ## 分发方式
 

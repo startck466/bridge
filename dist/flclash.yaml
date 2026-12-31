@@ -1,5 +1,5 @@
 # bridge 订阅配置 —— 由 build.py 生成，请勿直接编辑
-# 生成时间: 2026-12-12
+# 生成时间: 2026-12-31
 # 规则说明见 https://github.com/startck466/bridge/blob/main/RULES.md
 
 mixed-port: 7890
@@ -10,7 +10,6 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: false
 find-process-mode: off
-global-client-fingerprint: chrome
 
 dns:
   enable: true

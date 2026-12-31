@@ -38,7 +38,11 @@
 import io
 import json
 import os
+import sys
 import datetime
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build import DNS_BLOCK  # noqa: E402
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RULE = os.path.join(BASE, 'rule')
@@ -144,25 +148,9 @@ def write_clash(data, today, full=False):
     out.append('unified-delay: true')
     out.append('tcp-concurrent: false')
     out.append('find-process-mode: off')
-    out.append('global-client-fingerprint: chrome')
     out.append('')
     out.append('dns:')
-    out.append('  enable: true')
-    out.append('  ipv6: true')
-    out.append('  enhanced-mode: fake-ip')
-    out.append('  fake-ip-range: 198.18.0.1/16')
-    out.append('  fake-ip-filter:')
-    out.append('    - "*.lan"')
-    out.append('    - "*.local"')
-    out.append('  default-nameserver:')
-    out.append('    - 223.5.5.5')
-    out.append('    - 119.29.29.29')
-    out.append('  proxy-server-nameserver:')
-    out.append('    - https://dns.alidns.com/dns-query')
-    out.append('    - https://doh.pub/dns-query')
-    out.append('  nameserver:')
-    out.append('    - https://dns.alidns.com/dns-query')
-    out.append('    - https://doh.pub/dns-query')
+    out.extend(DNS_BLOCK)
     out.append('')
     out.append('proxies: []   # ← 方式 B：把你的节点写在这里')
     out.append('')

@@ -32,7 +32,6 @@ grok.com
 perplexity.ai
 poe.com
 character.ai
-character.ai
 pi.ai
 inflection.ai
 mistral.ai
@@ -85,4 +84,4 @@ notion.ai
 otter.ai
 fireflies.ai
 
-# 最后更新：2026-11-05
+# 最后更新：2026-12-31

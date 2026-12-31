@@ -231,13 +231,13 @@ def http_get(url, timeout=90):
 
 
 # ---------------------------------------------------------------- 1. 拉上游
-def step_fetch():
-    """下载上游国内域名清单。任一通道成功即止。"""
+def step_fetch(use_cached=False):
+    """下载上游国内域名清单。任一通道成功即止；全部失败且本地已有旧文件时安全回退。"""
     local = os.path.join(DATA, 'direct.txt')
     if not os.path.isdir(DATA):
         os.makedirs(DATA)
-    if os.path.isfile(local):
-        print('  本地已存在 direct.txt，直接沿用')
+    if use_cached and os.path.isfile(local):
+        print('  --use-cached：沿用本地已有 direct.txt')
         return
 
     body = None
@@ -255,6 +255,9 @@ def step_fetch():
             print('  通道失败 %s: %s' % (url.split('/')[2], str(e)[:60]))
             body = None
     if not body:
+        if os.path.isfile(local):
+            print('  !! 所有上游通道均失败，安全回退沿用本地已有 direct.txt')
+            return
         sys.exit('  所有上游通道均失败')
 
     tmp = local + '.new'
@@ -571,6 +574,7 @@ def step_verify(conf, ref, purge=True):
 
 def main():
     do_push = '--no-push' not in sys.argv
+    use_cached = '--use-cached' in sys.argv
     budget = DEFAULT_BUDGET
     for i, arg in enumerate(sys.argv):
         if arg == '--budget' and i + 1 < len(sys.argv):
@@ -610,7 +614,7 @@ def main():
     print('当前规则地址 ref: %s' % _ref.RULE_REF)
 
     print('\n[1/6] 拉取上游国内域名清单')
-    step_fetch()
+    step_fetch(use_cached=use_cached)
 
     print('\n[2/6] 重建规则集')
     stage = time.monotonic()
